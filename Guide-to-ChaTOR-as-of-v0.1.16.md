@@ -22,4 +22,21 @@ And finally, you'll want to launch the app
 
 ![Launch](https://github.com/user-attachments/assets/932d6003-076a-40d2-8f7a-2accc8df4f60)
 
+# Troubleshooting
+
+## The Application isn't launching
+
+If you received a prompt to send a crash report, your best bet is to submit the report and wait until the next version.
+
+## Windows Defender
+
+Because this software has not built up a reputation (it's too new) and isn't code-signed (too expensive), it is possible and highly likely that Windows Defender has prevented the application from running. Fortunately, Windows Defender can ignore user-specified directories. See [this](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26) tutorial from Microsoft.
+
+### Launcher Path
+
+If you installed ChaTOR through the itch.io launcher, then you can find your directory as such
+
+![Cog](https://github.com/user-attachments/assets/285b49b6-da52-49e9-bd17-cbf222dc200b)
+![Manage](https://github.com/user-attachments/assets/55c6b741-3191-40c0-892b-e2bd03120131)
+![Directory](https://github.com/user-attachments/assets/3aad3130-3bac-40e0-acde-62e04761defd)
 

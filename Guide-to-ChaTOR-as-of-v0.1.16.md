@@ -22,9 +22,7 @@ And finally, you'll want to launch the app
 
 ![Launch](https://github.com/user-attachments/assets/932d6003-076a-40d2-8f7a-2accc8df4f60)
 
-# Troubleshooting
-
-## The Application isn't launching
+# The Application isn't launching
 
 If you received a prompt to send a crash report, your best bet is to submit the report and wait until the next version.
 

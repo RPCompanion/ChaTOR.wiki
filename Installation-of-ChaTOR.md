@@ -38,7 +38,7 @@ If you received a prompt to send a crash report, your best bet is to submit the 
 
 Because this software has not built up a reputation (it's too new) and isn't code-signed (too expensive), it is possible and highly likely that Windows Defender has prevented the application from running. Fortunately, Windows Defender can ignore user-specified directories. See [this](https://support.microsoft.com/en-us/windows/add-an-exclusion-to-windows-security-811816c0-4dfd-af4a-47e4-c301afe13b26) tutorial from Microsoft.
 
-### Launcher Path
+### Application Path
 
 If you installed ChaTOR through the itch.io launcher, then you can find your directory as such
 

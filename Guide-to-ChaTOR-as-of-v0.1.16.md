@@ -2,9 +2,17 @@
 
 Builds are supplied to [itch.io](https://dakstrum.itch.io/chator) and can also be found in the project [discord](https://discord.gg/TwfBK94ree).
 
+## Manual Installation
+
+1. Download a zip archive from either itch.io or Discord. 
+2. Unzip in a directory of your choice.
+3. Click ChaTOR.exe to start.
+
+To uninstall, delete the directory.
+
 ## Installation using the itch.io launcher
 
-The itch.io launcher is the easiest way to download and run ChaTOR. It provides a mechanism for automatic updates, where other methods do not.
+Using the itch.io launcher is the preferred way to download and run ChaTOR. It provides a mechanism for automatic updates, where other methods do not.
 
 You may download the Launcher [here](https://itch.io/app), though you'll be required to register an [account](https://itch.io/register).
 
